@@ -1,0 +1,14 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './i18n/config'
+import './index.css'
+import App from './App'
+import DirectionProvider from './i18n/DirectionProvider'
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <DirectionProvider>
+      <App />
+    </DirectionProvider>
+  </StrictMode>,
+)
